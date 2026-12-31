@@ -426,12 +426,39 @@ footer img { height: 54px; width: auto; margin-bottom: 14px; opacity: 0.9; }
 .contact-strip a { color: var(--accent); text-decoration: none; font-weight: 700; }
 .contact-strip a:hover { text-decoration: underline; }
 
-/* --- About page photo --- */
-.about-photo {
-  width: min(380px, 82vw);
+/* --- About page quote split --- */
+.quote-split { padding: 84px 20px 20px; }
+.quote-split-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 36px;
+  align-items: center;
+}
+@media (min-width: 760px) { .quote-split-inner { grid-template-columns: 300px 1fr; gap: 48px; } }
+.quote-photo {
+  width: min(300px, 70vw);
   height: auto;
-  margin-top: 40px;
+  margin: 0 auto;
+  display: block;
   border-radius: var(--radius);
   border: 1px solid var(--border);
   box-shadow: 0 12px 34px rgba(0, 0, 0, 0.55);
 }
+.quote-text { margin: 0; }
+.quote-text blockquote {
+  font-family: 'Oswald', sans-serif;
+  font-size: clamp(1.4rem, 3.4vw, 2rem);
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--text);
+  margin-bottom: 18px;
+}
+.quote-text figcaption {
+  color: var(--accent);
+  font-family: 'Oswald', sans-serif;
+  letter-spacing: 1px;
+  font-size: 1rem;
+}
+@media (max-width: 759px) { .quote-text { text-align: center; } }
